@@ -1,0 +1,5 @@
+.DS_Store
+.venv-app/
+default of credit card clients.csv
+__pycache__/
+.ipynb_checkpoints/
